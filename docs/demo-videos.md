@@ -154,3 +154,5 @@ A new entry goes under the heading of the feature area it shows, in this shape:
 ```
 
 Add a heading for a feature area that has no video yet, and list it in the table of contents.
+
+Test-plan T5 touch: 2026-12-02T23:02:31Z
